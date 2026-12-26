@@ -1495,7 +1495,6 @@ body, button, select {font-family:"Noto Sans JP","Noto Sans CJK JP","Hiragino Sa
 /* v55: static theory reference; restrained sizing aligned to the diagrams below. */
 #model-a-guide .theory-content{width:min(100%,604px);}
 #model-a-guide .theory-subheading{font-size:1.04rem;font-weight:700;margin:23px 0 9px;color:#30343b;line-height:1.45;}
-#model-a-guide .theory-brief{font-size:.88rem;line-height:1.7;color:#42464b;margin:0 0 11px;}
 #model-a-guide .dim-table{width:100%;border-collapse:separate;border-spacing:0;border:1px solid #bfc3c8;border-radius:6px;overflow:hidden;font-size:.87rem;table-layout:fixed;background:white;}
 #model-a-guide .dim-table th,#model-a-guide .dim-table td{padding:10px 11px;border-bottom:1px solid #dee0e2;vertical-align:middle;line-height:1.45;}
 #model-a-guide .dim-table tr:last-child th,#model-a-guide .dim-table tr:last-child td{border-bottom:0;}
@@ -1535,15 +1534,7 @@ body, button, select {font-family:"Noto Sans JP","Noto Sans CJK JP","Hiragino Sa
 <style>
 /* v56 — Shared dimensions, restrained visual language */
 #model-a-guide .theory-content{width:min(100%,604px)}
-#model-a-guide .theory-brief{margin:0 0 12px;font-size:.87rem;line-height:1.7}
 #model-a-guide .theory-subheading{font-weight:700;margin:22px 0 8px}
-#model-a-guide .dimension-diagram{
-  display:grid;
-  grid-template-columns:82px repeat(4,minmax(0,1fr));
-  gap:4px;align-items:stretch;
-  border:1px solid #ced2d5;border-radius:7px;padding:9px;
-  background:#fff;
-}
 #model-a-guide .dimension-corner,#model-a-guide .dimension-column-label{
   display:flex;align-items:center;justify-content:center;min-height:27px;
   font-size:.77rem;font-weight:600;color:#535c64;
@@ -1625,7 +1616,6 @@ body, button, select {font-family:"Noto Sans JP","Noto Sans CJK JP","Hiragino Sa
   outline:none !important;box-shadow:none !important;
 }
 @media(max-width:600px){
-  #model-a-guide .dimension-diagram{grid-template-columns:59px repeat(4,minmax(0,1fr));padding:6px;gap:3px}
   #model-a-guide .dimension-corner{font-size:.65rem}
   #model-a-guide .dimension-step-note{font-size:.65rem}
   #model-a-guide .dimension-axis-label{font-size:.74rem}
@@ -1638,29 +1628,6 @@ body, button, select {font-family:"Noto Sans JP","Noto Sans CJK JP","Hiragino Sa
 </style><style>
 /* v57: shared grayscale dimension language, no decorative rounding. */
 #model-a-guide .theory-content{width:min(100%,468px);max-width:468px}
-#model-a-guide .theory-brief{font-size:.83rem;line-height:1.6;margin:0 0 11px}
-#model-a-guide .dimension-diagram{
-  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
-  gap:5px;width:100%;box-sizing:border-box;
-  border:0;border-radius:0;background:transparent;padding:0;
-}
-#model-a-guide .dim-column{display:flex;flex-direction:column;min-width:0}
-#model-a-guide .dim-column-name{
-  height:29px;display:flex;align-items:center;justify-content:center;
-  font-weight:700;font-size:.85rem;color:#34383b;border-bottom:1px solid #bfc3c7;
-  margin-bottom:5px
-}
-#model-a-guide .dim-stack{display:grid;grid-template-rows:repeat(4,34px);gap:3px}
-#model-a-guide .dim-level{
-  display:flex;align-items:center;justify-content:center;
-  border:0;border-radius:0;font-size:.79rem;font-weight:600;line-height:1.1;
-  white-space:nowrap;box-sizing:border-box;
-}
-#model-a-guide .dim-empty{background:transparent}
-#model-a-guide .dim-level-1{background:#444a50;color:#fff}
-#model-a-guide .dim-level-2{background:#757d85;color:#fff}
-#model-a-guide .dim-level-3{background:#afb6bc;color:#282e32}
-#model-a-guide .dim-level-4{background:#e0e4e7;color:#3b4146}
 #model-a-guide .dimension-caption{margin:8px 0 0;font-size:.74rem;line-height:1.55;color:#555b60}
 #model-a-guide .theory-subheading{margin:18px 0 9px}
 #model-a-guide .theory-roles-title{margin:21px 0 7px}
@@ -1725,9 +1692,6 @@ body, button, select {font-family:"Noto Sans JP","Noto Sans CJK JP","Hiragino Sa
 }
 #all-types #type-quadras .mini-fn:nth-child(2n+1){border-left-width:1px}
 @media (max-width:600px){
-  #model-a-guide .dim-stack{grid-template-rows:repeat(4,31px);gap:3px}
-  #model-a-guide .dim-column-name{height:27px}
-  #model-a-guide .dim-level{font-size:.73rem}
   #model-a-guide .theory-role{padding:9px 9px 10px}
   #model-a .model-fn{padding:7px 5px 7px 17px;gap:3px}
   #all-types #type-quadras .mini-model{width:min(100%,74px);max-width:74px}
@@ -1738,8 +1702,6 @@ body, button, select {font-family:"Noto Sans JP","Noto Sans CJK JP","Hiragino Sa
 #model-a-guide .theory-block,
 #model-a-guide .theory-number,
 #model-a-guide .theory-tag,
-#model-a-guide .dim-column-name,
-#model-a-guide .dim-level,
 #model-a-guide .meter-step,
 #model-a .model-panel,
 #model-a .model-fn,
@@ -1948,18 +1910,8 @@ body, button, select {font-family:"Noto Sans JP","Noto Sans CJK JP","Hiragino Sa
 <style>
 /* v63 — show eight function roles before the dimension explanation. */
 #model-a-guide .theory-roles-title { margin:5px 0 7px; }
-#model-a-guide .dimension-diagram { margin-bottom:0; }
 #model-a-guide .func-role-scroll { margin-bottom:23px; }
 
-/* Dimension explanation: stack first, then 1D–4D captions, without rules. */
-#model-a-guide .dim-column-name {
-  order:2;
-  height:24px;
-  border:0;
-  margin:6px 0 0;
-  color:#30353a;
-}
-#model-a-guide .dim-stack { order:1; }
 
 /* Outside the explanation graphic, count filled black circular dots. */
 #model-a-guide .func-role-table .dimension-meter,
@@ -2189,8 +2141,6 @@ body, button, select {font-family:"Noto Sans JP","Noto Sans CJK JP","Hiragino Sa
   padding-bottom:0;
 }
 #model-a-guide .func-role-table .dimension-meter .meter-step,
-#model-a-guide .dim-level,
-#model-a-guide .dim-column-name,
 #model-a-guide .func-role-cell .theory-number,
 #model-a .model-fn-pos {
   padding-top:2px;
@@ -2488,9 +2438,7 @@ html, body { background:#fff !important; }
 <style>
 /* v74: Chapter 2 labels are optically centered with balanced vertical
    padding; no inherited one-sided baseline nudge. Chapter 3 is untouched. */
-#model-a-guide .func-role-table .dimension-meter .meter-step,
-#model-a-guide .dim-level,
-#model-a-guide .dim-column-name {
+#model-a-guide .func-role-table .dimension-meter .meter-step {
   padding-top:0 !important;
   padding-bottom:0 !important;
   align-items:center;
@@ -2718,7 +2666,7 @@ html, body { background:#fff !important; }
 </section>
 <section aria-labelledby="heading-model-guide" class="chapter" id="model-a-guide">
 <div class="chapter-head"><h2 id="heading-model-guide"><span aria-hidden="true" class="chapter-index">2.</span><span class="chapter-heading-text">モデルAの機能と次元性</span></h2></div>
-<p class="chapter-intro">モデルAでは、タイプごとに8つの情報要素を8つの機能に割り当てます。</p>
+<p class="chapter-intro">モデルAでは、タイプごとに8つの情報要素を8つの機能に割り当てます。次元性は、判断に使える手がかりの種類を表します。経験は自分の体験、規範は一般的な基準、状況は場面への対応、時間は経過による変化です。</p>
 <div class="theory-content"><h3 class="theory-subheading theory-roles-title">8つの機能</h3><div class="func-role-scroll" aria-label="モデルAの4ブロックと8つの機能の表" tabindex="0"><table class="func-role-table"><thead><tr><th scope="col">ブロック</th><th colspan="2" scope="colgroup">機能</th></tr></thead><tbody><tr><th scope="row" class="func-role-group"><div class="func-role-group-inner"><span class="func-role-group-title">自我ブロック</span><div class="func-role-group-tags"><span class="role-attr is-on">強い</span><span class="role-attr is-on">意識</span><span class="role-attr is-on">重視</span></div></div></th><td class="func-role-cell"><div class="func-role-body">
 <span class="theory-number" aria-label="第1機能">1</span>
 <div class="func-role-title"><strong>主導機能</strong></div>
@@ -2751,7 +2699,7 @@ html, body { background:#fff !important; }
 <span class="theory-number" aria-label="第8機能">8</span>
 <div class="func-role-title"><strong>証明機能</strong></div>
 <div class="func-role-detail"><p>自然に使えるが、あまり意識を向けない機能。</p><span class="dimension-meter" role="img" aria-label="4次元：経験, 規範, 状況, 時間" title="4次元"><span class="meter-step is-filled dim-step-4">時間</span><span class="meter-step is-filled dim-step-3">状況</span><span class="meter-step is-filled dim-step-2">規範</span><span class="meter-step is-filled dim-step-1">経験</span></span></div>
-</div></td></tr></tbody></table></div><h3 class="theory-subheading">次元性</h3><p class="theory-brief">次元性は、判断に使える手がかりの種類を表します。経験は自分の体験、規範は一般的な基準、状況は場面への対応、時間は経過による変化です。</p><div aria-label="1Dは経験、2Dは経験と規範、3Dは経験・規範・状況、4Dは経験・規範・状況・時間を扱います。経験から時間へ、色は濃いグレーから薄いグレーになります。" class="dimension-diagram" role="img"><div class="dim-column"><div class="dim-column-name">1D</div><div class="dim-stack"><div aria-hidden="true" class="dim-level dim-empty"></div><div aria-hidden="true" class="dim-level dim-empty"></div><div aria-hidden="true" class="dim-level dim-empty"></div><div class="dim-level dim-level-1">経験</div></div></div><div class="dim-column"><div class="dim-column-name">2D</div><div class="dim-stack"><div aria-hidden="true" class="dim-level dim-empty"></div><div aria-hidden="true" class="dim-level dim-empty"></div><div class="dim-level dim-level-2">規範</div><div class="dim-level dim-level-1">経験</div></div></div><div class="dim-column"><div class="dim-column-name">3D</div><div class="dim-stack"><div aria-hidden="true" class="dim-level dim-empty"></div><div class="dim-level dim-level-3">状況</div><div class="dim-level dim-level-2">規範</div><div class="dim-level dim-level-1">経験</div></div></div><div class="dim-column"><div class="dim-column-name">4D</div><div class="dim-stack"><div class="dim-level dim-level-4">時間</div><div class="dim-level dim-level-3">状況</div><div class="dim-level dim-level-2">規範</div><div class="dim-level dim-level-1">経験</div></div></div></div></div>
+</div></td></tr></tbody></table></div></div>
 </section>
 <section aria-labelledby="heading-model" class="chapter" id="model-a">
 <div class="chapter-head"><h2 id="heading-model"><span aria-hidden="true" class="chapter-index">3.</span><span class="chapter-heading-text">情報要素と機能の対応</span></h2></div>

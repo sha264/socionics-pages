@@ -4,8 +4,8 @@ https://sha264.github.io/socionics-pages/ で公開しているページです�
 
 | 公開ファイル | 元ファイル |
 | --- | --- |
-| beginner.html（入門） | socionics_beginner_modelA_v88.html |
-| reference.html（早見表） | socionics_reference_v25.html |
+| beginner.html（入門） | socionics_beginner_modelA_v89.html |
+| reference.html（早見表） | socionics_reference_v26.html |
 
 ## 更新手順
 
