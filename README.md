@@ -1,6 +1,9 @@
 # socionics-pages
 
-https://sha264.github.io/socionics-pages/ で公開しているページです。
+次の2ページを公開しています。
+
+- 入門: https://sha264.github.io/socionics-pages/beginner.html
+- 早見表: https://sha264.github.io/socionics-pages/reference.html
 
 | 公開ファイル | 元ファイル |
 | --- | --- |
